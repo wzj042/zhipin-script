@@ -1,24 +1,5 @@
-# 编辑器与系统文件
-.DS_Store
-Thumbs.db
-.vscode/
-.idea/
-*.swp
-*.swo
-*~
-
-# Node（若使用构建工具链）
-node_modules/
-dist/
-build/
-*.log
-.npm
-.yarn
-
-# 油猴脚本本地调试产物
-*.user.js.bak
-dev/
-
-# 环境变量
-.env
-.env.local
+# 本地保存的网页和请求样本
+# 用 ref-sample/* 而非 ref-sample，让 ref-sample/.gitignore 与 ref-sample/README.md
+# 可以通过 ref-sample/.gitignore 内的反向放行被追踪；其他样本内容（*.html/*.har）
+# 仍被排除。
+ref-sample/*

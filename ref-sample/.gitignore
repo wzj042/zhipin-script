@@ -1,0 +1,6 @@
+# ref-sample 内部忽略规则
+# 父 .gitignore 排除 ref-sample/*（非隐藏内容）
+# 这里反向放行 .gitignore 与 README.md，使目录结构本身可被追踪
+*
+!.gitignore
+!README.md
