@@ -1,0 +1,24 @@
+# 编辑器与系统文件
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node（若使用构建工具链）
+node_modules/
+dist/
+build/
+*.log
+.npm
+.yarn
+
+# 油猴脚本本地调试产物
+*.user.js.bak
+dev/
+
+# 环境变量
+.env
+.env.local
